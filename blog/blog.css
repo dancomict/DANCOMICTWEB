@@ -1,0 +1,63 @@
+:root{
+  --blue:#0A2472;--blue-mid:#1B3FA0;--blue-pale:#EBF0FF;
+  --yellow:#FFD100;--white:#fff;--off:#F8F9FF;--dark:#050E30;
+  --gray:#606B80;--border:rgba(10,36,114,.14);
+  --font:'Century Gothic','CenturyGothic','Gill Sans MT','Gill Sans',Calibri,'Trebuchet MS',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--dark);font-family:var(--font);line-height:1.7}
+a{color:inherit}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:5;padding:10px 14px;background:var(--blue);color:var(--white)}
+.skip-link:focus{top:12px}
+.site-header{background:var(--blue);color:var(--white);border-bottom:4px solid var(--yellow)}
+.header-inner{max-width:1120px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--white);font-weight:700;text-decoration:none}
+.brand img{width:170px;height:auto}
+.site-nav{display:flex;align-items:center;gap:20px}
+.site-nav a{color:var(--white);font-size:.9rem;font-weight:700;text-decoration:none}
+.site-nav a:hover,.site-nav a:focus{color:var(--yellow)}
+.wrap{width:min(100% - 40px,1000px);margin:0 auto}
+.breadcrumb{padding:22px 0 10px;color:var(--gray);font-size:.85rem}
+.breadcrumb a{color:var(--blue-mid);font-weight:700}
+.page-heading{padding:20px 0 34px}
+.eyebrow{color:var(--blue-mid);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em}
+h1,h2,h3{color:var(--blue);line-height:1.25}
+h1{max-width:850px;margin:10px 0 14px;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.035em}
+.lede{max-width:760px;margin:0;color:var(--gray);font-size:1.08rem}
+.guide-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;padding:10px 0 46px}
+.guide-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid var(--border);border-radius:14px;background:var(--off);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.guide-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(10,36,114,.12)}
+.guide-card .category{color:var(--blue-mid);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.guide-card h2{margin:12px 0 8px;font-size:1.35rem}
+.guide-card p{margin:0 0 18px;color:var(--gray);font-size:.93rem}
+.read-link{margin-top:auto;color:var(--blue-mid);font-weight:700}
+.article{max-width:760px;padding-bottom:48px}
+.article-meta{color:var(--gray);font-size:.86rem}
+.article h1{font-size:clamp(2rem,5vw,3rem)}
+.article h2{margin:34px 0 10px;font-size:1.45rem}
+.article p,.article li{font-size:1rem}
+.article ul,.article ol{padding-left:24px}
+.article li{padding-left:4px;margin:8px 0}
+.notice{margin:24px 0;padding:16px 18px;border-left:4px solid var(--yellow);background:var(--blue-pale);border-radius:0 10px 10px 0}
+.notice p{margin:0}
+.article a,.source-list a{color:var(--blue-mid);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.related{padding:28px 0 44px;border-top:1px solid var(--border)}
+.related h2{font-size:1.35rem}
+.related-links{display:flex;flex-wrap:wrap;gap:12px}
+.related-links a{padding:10px 14px;border:1px solid var(--border);border-radius:8px;color:var(--blue);font-weight:700;text-decoration:none}
+.related-links a:hover{background:var(--blue-pale)}
+.help-box{margin:30px 0;padding:22px;border-radius:12px;background:var(--blue);color:var(--white)}
+.help-box h2{margin:0 0 8px;color:var(--yellow);font-size:1.3rem}
+.help-box p{margin:0 0 12px}
+.help-box a{color:var(--yellow)}
+.site-footer{padding:24px;background:var(--blue);color:rgba(255,255,255,.8);font-size:.82rem}
+.footer-inner{max-width:1000px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.site-footer a{color:var(--white)}
+@media(max-width:640px){
+  .header-inner{align-items:flex-start;flex-direction:column;padding:14px 20px}
+  .site-nav{gap:14px;flex-wrap:wrap}
+  .site-nav a{font-size:.84rem}
+  .wrap{width:min(100% - 32px,1000px)}
+  .guide-card{padding:20px}
+}
