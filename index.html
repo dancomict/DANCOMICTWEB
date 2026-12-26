@@ -437,8 +437,15 @@ textarea{resize:vertical;min-height:112px}
 .cat-btn:hover{transform:translateY(-2px)}
 
 /* ══ FOOTER ══ */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:1180px;margin:0 auto}
+.guide-card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--white);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.guide-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.guide-topic{color:var(--blue-mid);font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.guide-card h3{color:var(--blue);font-size:1.1rem;line-height:1.35}
+.guide-card p{color:var(--gray);font-size:.9rem;line-height:1.65}
+.guide-read{margin-top:auto;padding-top:4px;color:var(--blue);font-size:.88rem;font-weight:700}
 footer{background:var(--blue);color:rgba(255,255,255,.65);padding:56px 5% 26px;border-top:4px solid var(--yellow)}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:44px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:28px;margin-bottom:44px}
 .f-logo{margin-bottom:14px}
 .f-logo img{height:58px;width:auto;max-width:200px}
 .f-brand p{font-size:.83rem;line-height:1.68;max-width:265px;color:rgba(255,255,255,.6);margin-bottom:18px}
@@ -548,6 +555,7 @@ footer ul a:hover{color:var(--yellow)}
     <li><a href="#gallery">Gallery</a></li>
     <li><a href="#socials">Socials</a></li>
     <li><a href="#faq">FAQ</a></li>
+    <li><a href="/blog/">Guides</a></li>
     <li><a href="#why">Why Us</a></li>
     <li><a href="#testimonials">Reviews</a></li>
     <li><a href="#about">About</a></li>
@@ -1481,6 +1489,36 @@ footer ul a:hover{color:var(--yellow)}
   </div>
 </section>
 
+<!-- HELP GUIDES -->
+<section id="guides" style="background:var(--off)">
+  <div class="section-center reveal">
+    <div class="section-label">DANCOM Help Guides</div>
+    <h2>Clear Answers for <em>Everyday Online Tasks</em></h2>
+    <p class="section-sub">Practical troubleshooting for eCitizen, KNEC and school portals—plus links to official sources.</p>
+  </div>
+  <div class="guide-grid">
+    <a class="guide-card" href="/blog/ecitizen-account-help/">
+      <span class="guide-topic">eCitizen · Account access</span>
+      <h3>eCitizen Login or Account Recovery in Kenya</h3>
+      <p>Safe steps to try when you cannot sign in, receive a verification code or find an application payment.</p>
+      <span class="guide-read">Read the guide →</span>
+    </a>
+    <a class="guide-card" href="/blog/knec-results-certificate-help/">
+      <span class="guide-topic">KNEC · Exams &amp; certificates</span>
+      <h3>KNEC Results or Certificate Questions</h3>
+      <p>What to check first, how to confirm the right official channel and where to ask about candidate records.</p>
+      <span class="guide-read">Read the guide →</span>
+    </a>
+    <a class="guide-card" href="/blog/school-portal-troubleshooting/">
+      <span class="guide-topic">Schools · Online portals</span>
+      <h3>School Portal and Application Problems</h3>
+      <p>A checklist for login, application status, document uploads and payment-record issues.</p>
+      <span class="guide-read">Read the guide →</span>
+    </a>
+  </div>
+  <p style="text-align:center;margin-top:24px"><a href="/blog/" style="color:var(--blue);font-weight:700">Browse all help guides →</a></p>
+</section>
+
 <!-- ABOUT -->
 <section id="about">
   <div class="about-layout">
@@ -1630,6 +1668,15 @@ footer ul a:hover{color:var(--yellow)}
         <li><a href="#govt">HELB / HEF</a></li>
         <li><a href="#govt">KUCCPS</a></li>
         <li><a href="#govt">TSC Services</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help Guides</h4>
+      <ul>
+        <li><a href="/blog/">All guides</a></li>
+        <li><a href="/blog/ecitizen-account-help/">eCitizen account help</a></li>
+        <li><a href="/blog/knec-results-certificate-help/">KNEC results &amp; certificates</a></li>
+        <li><a href="/blog/school-portal-troubleshooting/">School portal help</a></li>
       </ul>
     </div>
     <div>
